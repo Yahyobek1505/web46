@@ -1,0 +1,35 @@
+.box{
+    width: 350px;
+    background-color: aqua;
+    margin-left: 30px;
+    padding: 6px;
+    display: inline-block;
+    border:  3px solid red;
+    border-radius: 40px;
+}
+img{
+    width: 100%;
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+}
+
+#quti{
+    display: none;
+}
+button{
+    width: 90px;
+    background-color: blue;
+    color: beige;
+    height: 40px;
+    cursor: pointer;
+}
+
+
+/* 
+1) git config --global user.name "Yahyobek1505"
+2) git config --global user.email 
+3) git init 
+4) git add .
+
+
+*/
